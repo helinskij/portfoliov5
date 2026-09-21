@@ -108,6 +108,13 @@ export const PROJECTS = [
     status: 'LIVE',
   },
   {
+    name: 'SOC L1 Analyst Simulator',
+    tech: ['React', 'Vite', 'CSS'],
+    desc: 'A browser game where you are a newly hired SOC Analyst, doing alert triage trying not to get fired.',
+    link: 'https://helinskij.github.io/SOC-Analyst-Simulator/',
+    status: 'LIVE',
+  },
+  {
     name: 'Paper Soccer',
     tech: ['HTML', 'CSS', 'JavaScript'],
     desc: 'Browser-based multiplayer Paper Soccer game built from scratch in plain HTML/CSS/JS, with a live server to play against other people. Playable right here — open soccer.exe on the desktop.',
